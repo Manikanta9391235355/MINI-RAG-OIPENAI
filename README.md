@@ -5,6 +5,8 @@ The system allows users to ask healthcare-related questions and get **accurate a
 
 ---
 
+LIVE LINK:https://mini-rag-oipenai-cjh4yzm8gnk6xrzkcfnexi.streamlit.app/
+
 ## ⚡ Features
 
 - Uses **OpenAI embeddings** (`text-embedding-3-small`) to convert healthcare text into vectors.
